@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tasks": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./mcp-servers/tasks/dist/index.js"],
+      "env": {
+        "DATABASE_PATH": "./data/personal-os.db"
+      }
+    }
+  }
+}
