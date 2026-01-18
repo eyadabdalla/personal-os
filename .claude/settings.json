@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "mcp__tasks__*"
+      "mcp__tasks__*",
+      "mcp__calendar__*"
     ]
   },
   "cleanupPeriodDays": 365

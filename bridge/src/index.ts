@@ -48,9 +48,11 @@ bot.use(async (ctx, next) => {
 // Helper: Run Claude Code with a prompt
 async function runClaude(prompt: string): Promise<string> {
   return new Promise((resolve, reject) => {
-    console.log(`Running: ${CLAUDE_PATH} -p "${prompt.substring(0, 50)}..."`);
+    console.log(`Running: ${CLAUDE_PATH} --continue --model opus -p "${prompt.substring(0, 50)}..."`);
 
-    const child = spawn(CLAUDE_PATH, ['-p', prompt, '--output-format', 'text'], {
+    // Use --continue to maintain conversation history across messages
+    // Use --model opus to use Claude Opus 4.5
+    const child = spawn(CLAUDE_PATH, ['--continue', '--model', 'opus', '-p', prompt, '--output-format', 'text'], {
       cwd: PERSONAL_OS_PATH,
       stdio: ['ignore', 'pipe', 'pipe'], // Ignore stdin, pipe stdout/stderr
     });

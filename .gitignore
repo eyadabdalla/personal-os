@@ -9,6 +9,11 @@ data/*.db
 data/*.db-wal
 data/*.db-shm
 
+# Auth tokens and credentials
+data/*token*.json
+data/*credentials*.json
+google-credentials.json
+
 # Environment
 .env
 .env.local

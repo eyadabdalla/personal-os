@@ -7,6 +7,17 @@
       "env": {
         "DATABASE_PATH": "./data/personal-os.db"
       }
+    },
+    "calendar": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./mcp-servers/calendar/dist/index.js"],
+      "env": {
+        "GOOGLE_CREDENTIALS_PATH": "./google-credentials.json",
+        "GOOGLE_TOKEN_PATH": "./data/google-token.json",
+        "LIFE_CALENDAR_ID": "9d159d3c0a6519a4fb84f9cc55a8dc6998b962bd8402ef8ef40edcab4b5edfb4@group.calendar.google.com",
+        "READ_CALENDAR_IDS": "9d159d3c0a6519a4fb84f9cc55a8dc6998b962bd8402ef8ef40edcab4b5edfb4@group.calendar.google.com,eyad@plena.health"
+      }
     }
   }
 }
